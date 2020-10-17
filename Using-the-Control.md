@@ -1,7 +1,7 @@
 ### To use the control
 1. Create a New Form i.e `Form1.cs`
 2. Add the MdiTabCtrl to the empty/new form
-3. Dock the control to **FIll **
+3. Dock the control to **Fill **
 4. Change all the properties through the designer to your taste.
 5. Create another Form i.e `ChildForm.cs`
 
@@ -9,7 +9,7 @@
 ```
 using System.Windows.Forms;
 
-namespace WindowsFormsApp2
+namespace MdiTabCtrlSample
 {
     public partial class Form1 : Form
     {
@@ -19,6 +19,14 @@ namespace WindowsFormsApp2
         {
             InitializeComponent();
 
+            NewTab();
+            NewTab();
+            NewTab();
+            tabControl1.TabPages[1].Select(); //select a tab page of choice
+        }
+
+        public void NewTab()
+        {
             Form cform = new ChildForm(); //call an instance of a class you want to show in a tab
             tabcount = tabcount + 1;
             cform.Text = "This is Tab " + tabcount; //Declare text for this tab
