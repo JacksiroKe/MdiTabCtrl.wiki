@@ -1,7 +1,7 @@
 ### To use the control
 1. Create a New Form i.e `Form1.cs`
 2. Add the MdiTabCtrl to the empty/new form
-3. Dock the control to **Fill **
+3. Dock the control to **Fill**
 4. Change all the properties through the designer to your taste.
 5. Create another Form i.e `ChildForm.cs`
 
